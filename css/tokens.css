@@ -14,6 +14,9 @@
   --brand-coral:#F16C42;
   --brand-sky:#8EB9EC;
   --brand-ink:#20211E;
+  --text-secondary:#696561;
+  --text-third:#B2A6A1;
+  --text-decorative:var(--brand-coral);
 
   /* ---------- 顏色：F・空 天空藍 × 琥珀 ---------- */
   --white:#FDFEFF;
@@ -41,6 +44,8 @@
   /* ---------- 字型 ---------- */
   /* 英文・數字：Sora（可變 100–800，無斜體） */
   --en:"Sora",sans-serif;
+  --en-manrope:"Manrope","Noto Sans TC","Zen Kaku Gothic New",sans-serif;
+  --en-decorative:"Libre Bodoni",Georgia,serif;
   /* 中日文：預設繁中優先，日文頁由下方 :lang(ja) 覆寫 */
   --sans:"Noto Sans TC","Zen Kaku Gothic New",sans-serif;
 
@@ -91,4 +96,10 @@
 :lang(zh-Hant),:lang(zh-TW),:lang(zh){
   --sans:"Noto Sans TC","Zen Kaku Gothic New",sans-serif;
   font-family:var(--sans);
+}
+.portfolio-type:lang(zh-Hant),.portfolio-type :lang(zh-Hant){
+  font-family:var(--en-manrope);
+}
+.portfolio-type{
+  font-size:var(--fs-md);
 }
