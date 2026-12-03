@@ -19,9 +19,7 @@ body{background:var(--brand-warm-white) /* 原色 #fff */;color:var(--ink)}
 .project-shell{display:grid;grid-template-columns:minmax(235px,20%) minmax(0,80%);min-height:100vh}
 .project-sidebar{height:100dvh;position:sticky;top:0;align-self:start;display:flex;flex-direction:column;padding:clamp(22px,2.5vw,42px) clamp(18px,2.4vw,38px) 26px;background:var(--brand-warm-white) /* 原色 #fafbf9；前版 #8EB9EC */;border-right:1px solid var(--brand-beige) /* 原色 #d7dcd7 */;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 .sidebar-top{flex:0 0 auto}
-.sidebar-brand{display:block;font:700 var(--fs-t4)/1.25 var(--en-manrope);letter-spacing:-.06em}
-.sidebar-brand span{display:block;margin-top:6px;font:400 var(--fs-2xs)/1.5 var(--en-manrope);letter-spacing:.07em;color:var(--brand-ink) /* 原色 #768079 */}
-.sidebar-statement{font-size:var(--fs-md);font-weight:600;line-height:1.75;letter-spacing:-.03em;margin:27px 0 16px}
+.sidebar-statement{font-weight:600;line-height:1.75;letter-spacing:-.03em;margin:27px 0 16px}
 .sidebar-pill{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;min-width:140px;padding:6px 12px 6px 14px;border:1px solid var(--brand-beige) /* 原色 #424b43 */;border-radius:30px;font:600 var(--fs-xs)/1.3 var(--en-manrope);transition:background .2s,color .2s}
 .sidebar-pill:hover{background:var(--brand-ink) /* 原色 #253c2e */;color:var(--brand-warm-white) /* 原色 #fff */}
 .sidebar-pill span{font-size:var(--fs-lg);font-weight:400}
@@ -50,7 +48,7 @@ body{background:var(--brand-warm-white) /* 原色 #fff */;color:var(--ink)}
 .project-content .nav{margin-bottom:30px}
 @media(min-width:1500px){.project-shell{grid-template-columns:20% 80%}.project-sidebar{padding-left:42px;padding-right:42px}}
 @media(max-width:1050px){.project-shell{grid-template-columns:255px minmax(0,1fr)}.project-sidebar{padding:25px 20px}.project-content .wrap{width:calc(100% - 58px)}.project-content .hero h1{font-size:var(--fs-t1);line-height:var(--lh-tight)}.project-content .editorial-row{gap:28px}}
-@media(max-width:760px){.project-shell{display:block}.project-sidebar{position:relative;height:auto;min-height:0;overflow:visible;padding:20px 19px;border-right:0;border-bottom:1px solid var(--brand-beige) /* 原色 #d7dcd7 */}.sidebar-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.sidebar-brand{font-size:var(--fs-t4);margin-right:auto}.sidebar-statement{display:none;font-size:var(--fs-md)}.sidebar-top .sidebar-pill{min-width:95px}.sidebar-projects{margin:20px 0 0;flex:auto}.sidebar-projects h2{font-size:var(--fs-t4);margin:0 0 8px;line-height:var(--lh-tight)}.sidebar-projects h2 span{display:none}.sidebar-projects{display:flex;gap:12px;align-items:center;overflow-x:auto;padding-bottom:5px}.sidebar-projects a{white-space:nowrap;border:0!important;padding:5px 0;font-size:var(--fs-sm)}.sidebar-projects a span{display:none}.sidebar-bottom{display:none}.project-content .wrap{width:calc(100% - 38px)}.project-content .topbar{padding:15px 0}.project-content .hero{padding:60px 0 30px}.project-content .hero h1{font-size:var(--fs-t1);line-height:var(--lh-tight)}.project-content .story>.wide-image:first-child .story-visual{min-height:250px}.project-content .chapter:nth-of-type(4){padding:35px 18px}}
+@media(max-width:760px){.project-shell{display:block}.project-sidebar{position:relative;height:auto;min-height:0;overflow:visible;padding:20px 19px;border-right:0;border-bottom:1px solid var(--brand-beige) /* 原色 #d7dcd7 */}.sidebar-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}.sidebar-brand{margin-right:auto}.sidebar-statement{display:none;font-size:var(--fs-md)}.sidebar-top .sidebar-pill{min-width:95px}.sidebar-projects{margin:20px 0 0;flex:auto}.sidebar-projects h2{font-size:var(--fs-t4);margin:0 0 8px;line-height:var(--lh-tight)}.sidebar-projects h2 span{display:none}.sidebar-projects{display:flex;gap:12px;align-items:center;overflow-x:auto;padding-bottom:5px}.sidebar-projects a{white-space:nowrap;border:0!important;padding:5px 0;font-size:var(--fs-sm)}.sidebar-projects a span{display:none}.sidebar-bottom{display:none}.project-content .wrap{width:calc(100% - 38px)}.project-content .topbar{padding:15px 0}.project-content .hero{padding:60px 0 30px}.project-content .hero h1{font-size:var(--fs-t1);line-height:var(--lh-tight)}.project-content .story>.wide-image:first-child .story-visual{min-height:250px}.project-content .chapter:nth-of-type(4){padding:35px 18px}}
 @media(prefers-reduced-motion:reduce){.sidebar-pill,.sidebar-projects a{transition:none}}
 .eyebrow,.step-label,.sidebar-pill,.sidebar-cta,.sidebar-projects a span{display:none!important}.sidebar-top,.sidebar-bottom,.hero{border-color:transparent!important}.project-sidebar{box-shadow:none!important}
 /* Unified interaction and accessible highlights */
@@ -71,7 +69,7 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
         <div class="project-shell">
             <aside class="project-sidebar" aria-label="Minato Studio 與作品導覽">
                 <div class="sidebar-top">
-                    <a class="portfolio-action sidebar-brand" href="/inquiry.html">Minato Studio<span>小港製作所</span></a>
+                    <a class="portfolio-action portfolio-brand sidebar-brand" href="/inquiry.html">MINATO STUDIO <span>小港製作所</span></a>
                     <p class="sidebar-statement">把複雜的服務，<br>設計成容易理解的體驗。</p>
                 </div>
                 <nav class="sidebar-projects" aria-label="所有作品">
@@ -97,7 +95,7 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                 <main>
                     <div class="wrap">
                         <section class="hero">
-                            <h1>讓企業客戶看懂升級價值，<br>也讓業務更容易說明產品。</h1>
+                            <h1>讓企業客戶看懂升級價值，<br>也讓業務更容易說明產品</h1>
                             <p class="hero-lead">從實際業務溝通情境出發，重新安排產品資訊，並設計可探索的升級前後比較，讓新增功能的價值直接呈現在客戶眼前。</p>
                             <div class="tags">
                                 <span>B2B 產品介紹</span>
@@ -113,10 +111,18 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                         <img src="/src/optimized/works/B2b/Cover%2001.webp"
                                   alt="Cover"
                                  style="display: block; width: 100%; height: auto;" width="1920" height="1080">
+                        <dl class="case-overview">
+                            <dt>專案品牌</dt>
+                            <dd>104 人力銀行｜給企業的企業形象產品</dd>
+                            <dt>合作團隊</dt>
+                            <dd>產品經理（PM）、前端工程師</dd>
+                            <dt>我負責</dt>
+                            <dd>根據 GA 數據、企業客戶訪談與 PM 回饋，重排產品介紹內容，設計升級前後的互動比較，讓企業客戶看懂功能差異，也方便業務示範。</dd>
+                        </dl>
                         <article class="story">
                             <section class="chapter">
                                 <div class="chapter-intro">
-                                    <h2>功能持續增加，<br>但客戶未必看得懂差異。</h2>
+                                    <h2>功能持續增加，<br>但客戶未必看得懂差異</h2>
                                     <p>隨著企業形象服務更新與擴充，原有產品介紹頁需要重新說明新增功能及升級後的實際差異。舊版偏向企業形象與視覺特色的展示，當業務向企業客戶介紹服務時，往往需要另外開啟其他頁面，才能把功能說明完整。</p>
                                     <p>透過 GA 數據觀察，我發現這個頁面的自然進站流量相對有限；PM 也回饋業務需要更新新產品的介紹方式。<strong class="hl-strong">因此我主動與 PM 重新討論頁面的角色，讓它同時成為客戶自主探索與業務說明時都能使用的溝通工具。</strong></p>
                                 </div>
@@ -140,21 +146,21 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                             </section>
                             <section class="chapter">
                                 <div class="chapter-intro">
-                                    <h2>先回答客戶在意什麼，<br>再決定功能怎麼介紹。</h2>
+                                    <h2>先回答客戶在意什麼，<br>再決定功能怎麼介紹</h2>
                                     <p>使用者訪談中，企業客戶反覆提到希望透過更多元的方式吸引人才，也會比較其他服務的功能，並關心如何展現自身企業特色。這些需求提醒我們，客戶關心的並不只有頁面是否好看、吸睛。</p>
                                     <p><strong class="hl-strong">我依照客戶重視的需求調整功能優先順序，先說明功能能為招募帶來什麼價值，再展示影片、動態內容等功能如何實際呈現在企業頁面。</strong> 網站不需要替產品團隊決定提供哪些功能，但需要讓已提供的價值被清楚理解。</p>
                                 </div>
                                 <figure class="wide-image">
-                                    <img src="/src/optimized/works/B2b/Cover%2001.webp"
+                                    <img src="/src/optimized/works/B2b/Detail.webp"
                                              alt="舊版產品介紹頁"
-                                            style="display: block; width: 100%; height: auto;" loading="lazy" decoding="async" width="1920" height="1080">
+                                            style="display: block; width: 100%; height: auto;" loading="lazy" decoding="async" width="1560" height="878">
                                     <figcaption class="caption">CONTENT STRATEGY / 依使用者需求重新安排產品介紹的順序</figcaption>
-                                    <strong>客戶關注的效益 → 功能排序 → 實際畫面</strong>
+
                                 </figure>
                             </section>
                             <section class="chapter">
                                 <div class="chapter-intro">
-                                    <h2>升級前後的差異，<br>不該靠客戶自己找。</h2>
+                                    <h2>升級前後的差異，<br>不該靠客戶自己找</h2>
                                     <p>原本業務需要切換不同頁面，才能說明新增功能及升級後的呈現方式。新版將升級前後的範例放在同一個比較體驗中，切換時維持對應的畫面位置，並淡化沒有改變的項目，讓新增部分成為視覺焦點。</p>
                                     <p><strong class="hl-strong">透過固定比較脈絡、降低無關資訊的干擾，減少使用者記住前一個畫面、再自行尋找差異的認知負擔。</strong> 客戶不必先熟悉所有功能名稱，就能看見升級後實際多了什麼。</p>
                                 </div>
@@ -185,14 +191,14 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                                     <video autoplay muted playsinline loop controls
                                          aria-label="升級前／升級後互動比較"
                                          style="display: block; width: 100%; height: auto;">
-                                     <source src="/src/works/B2b/BF.mov" type="video/quicktime">
+                                     <source src="/src/works/B2b/BF.mov" type="video/mp4">
                                      </video>
 
-                                    <figcaption class="caption">INTERACTION DEMO / 將功能差異轉化為可探索的比較體驗</figcaption>
+                                    <figcaption class="caption">INTERACTION DEMO / 將功能轉化為可探索的比較體驗</figcaption>
                                 </figure>
                                 <div class="editorial-row">
                                     <div class="text">
-                                        <h3>功能說明，出現在它真正發生的位置。</h3>
+                                        <h3>功能說明，出現在它真正發生的位置</h3>
                                         <p>例如滑過形象影片區域時，直接顯示這項功能如何呈現公司文化與職場環境。<strong class="hl-strong">讓功能名稱、使用畫面與招募價值在同一個視覺脈絡下被理解。</strong></p>
                                         <p>這也讓業務可以直接操作頁面向客戶說明，減少在不同資料與頁面之間切換的需求。</p>
                                     </div>
@@ -205,7 +211,7 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                             </section>
                             <section class="chapter">
                                 <div class="chapter-intro">
-                                    <h2>讓產品更新的價值，<br>更容易被理解與推廣。</h2>
+                                    <h2>讓產品更新的價值，<br>更容易被理解與推廣</h2>
                                     <p>新版整合產品功能、使用後的實際呈現方式與升級差異，讓客戶可以自行探索，也讓業務能使用同一頁面介紹產品。<strong class="hl-strong">網站在這次產品更新中的貢獻，是把新增價值轉化為更容易理解、比較與說明的內容。</strong></p>
                                     <p>在產品功能擴充與業務推廣期間，整體服務指標也有提升：</p>
                                 </div>
@@ -223,7 +229,7 @@ a[href]:focus-visible{outline:2px solid var(--brand-ink) /* 原色 #8da8b5 */;ou
                                         <span>服務滿意度</span>
                                     </div>
                                 </div>
-                                <p class="caption">以上為專案期間提供的整體業務／服務數據；統計期間與比較基準待補。產品新增功能、價格策略與業務推廣皆可能影響結果，不能單獨歸因於網頁改版。</p>
+                                <p class="caption">以上為專案期間提供的整體業務／服務數據;產品新增功能、價格策略與業務推廣皆可能影響結果，不能單獨歸因於網頁改版。</p>
                             </section>
                             <div class="closing">
                                 <h2>從功能介紹，<br>走向<span class="hl hl-underline">真正能協助溝通的產品體驗。</span></h2>

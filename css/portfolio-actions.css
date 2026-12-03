@@ -1,5 +1,41 @@
+.portfolio-type .portfolio-brand {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: var(--ls-label);
+}
+
+.portfolio-brand span {
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.sidebar-brand span {
+  display: block;
+}
+
+.case-overview {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 8px 16px;
+  max-width: 780px;
+  margin: 24px auto 0;
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+}
+
+.case-overview dt {
+  color: var(--brand-ink);
+  font-weight: 700;
+}
+
+.case-overview dd {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
 .project-sidebar .sidebar-statement {
   margin-top: 12px;
+  font-size: var(--fs-sm);
 }
 
 .project-sidebar .sidebar-projects h2,
@@ -47,6 +83,11 @@
 
 .portfolio-type .portfolio-action-filled:hover {
   background-color: #fff;
+}
+
+.portfolio-type .cta-link:hover {
+  background-color: var(--brand-coral);
+  color: var(--brand-ink);
 }
 
 .portfolio-type .portfolio-action:active {
